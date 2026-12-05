@@ -87,6 +87,8 @@ automatic subtitles, or in-frame text.
 
 ## Example 2: Story-led product placement
 
+Watch [Alien Recharge](../README.en.md#demo-film) for an example of a product entering the story by helping the characters solve an immediate problem.
+
 ### Brief for the assistant
 
 ```text
