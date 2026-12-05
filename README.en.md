@@ -2,7 +2,7 @@
 
 **Turn a creative brief into a Chinese narrative video prompt for Seedance 2.5.**
 
-[中文](README.md) · [English](README.en.md) · [Worked examples](docs/examples.en.md) · [Skill instructions](SKILL.md)
+[中文](README.md) · [English](README.en.md) · [Demo film](#demo-film) · [Worked examples](docs/examples.en.md) · [Skill instructions](SKILL.md)
 
 ![HDR-seedance-2-5: narrative prompts and cinematic freedom](assets/hero.png)
 
@@ -45,6 +45,14 @@ Explicit requests for a director-level storyboard, shot sizes, camera movement, 
 | Revising an existing prompt | Original text, non-negotiables, current problem | Preserve story and remove unintended filmmaking restrictions |
 
 The skill helps articulate constraints. It cannot guarantee verbatim dialogue, exact lettering, product geometry, or identity consistency across generations. Review the actual video and iterate.
+
+## Demo film
+
+**Alien Recharge** · Story-led product placement · 1 min 39 sec · 9:16
+
+After their spacecraft makes an emergency landing, two aliens meet a local man in a field. Their need to restore power brings the charging unit into the action and sets up the return to flight. Watch for when the product appears, how the characters use it, and how their everyday reactions play against the sci-fi premise.
+
+https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742
 
 ## Installation and invocation
 
