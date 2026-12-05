@@ -54,8 +54,6 @@ Skill 能帮助明确约束，但不能保证生成平台逐字保留对白、�
 
 https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742
 
-[打开样片视频](https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742)
-
 ## 安装与调用
 
 ### 准备

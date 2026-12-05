@@ -54,8 +54,6 @@ After their spacecraft makes an emergency landing, two aliens meet a local man i
 
 https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742
 
-[Open the demo video](https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742)
-
 ## Installation and invocation
 
 ### Requirements
