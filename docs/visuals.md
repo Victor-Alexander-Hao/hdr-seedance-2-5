@@ -46,4 +46,3 @@ Use case: illustration-story. Asset type: illustrative narrative triptych for do
 Edit workflow text in the SVG source, keeping the two languages aligned. If changing the story or examples, update the image caption so it does not imply that illustration details are verified video results.
 
 修改流程图时直接编辑 SVG 源文件，并保持双语内容对应；故事变化时同步修改图注，不把示意图当作已验证的成片。
-
