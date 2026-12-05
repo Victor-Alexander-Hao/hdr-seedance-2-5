@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="590" viewBox="0 0 1280 590" role="img" aria-labelledby="title desc">
+<title id="title">From a brief to a narrative prompt</title><desc id="desc">Define the story constraints. Leave room for cinematic judgment.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#8e9bab"/></marker></defs>
+<rect width="1280" height="590" rx="20" fill="#101722"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="40" y="59" fill="#f5f2eb" font-size="32" font-weight="700">From a brief to a narrative prompt</text>
+<text x="40" y="97" fill="#aab6c6" font-size="18">Define the story constraints. Leave room for cinematic judgment.</text>
+<rect x="32" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="52" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">01</text>
+<text x="52" y="214" font-size="23" font-weight="700" fill="#f5f2eb">Brief &amp; references</text>
+<text x="52" y="257" font-size="17" fill="#b9c4d3">Characters, goals, context</text>
+<text x="52" y="289" font-size="17" fill="#b9c4d3">Essential lines and actions</text>
+<text x="52" y="321" font-size="17" fill="#b9c4d3">References and ending state</text>
+<path d="M310 250 H334" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="342" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#c9aa76" stroke-width="1.5"/>
+<text x="362" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">02</text>
+<text x="362" y="214" font-size="23" font-weight="700" fill="#f5f2eb">Skill structures</text>
+<text x="362" y="257" font-size="17" fill="#b9c4d3">Causality and performance</text>
+<text x="362" y="289" font-size="17" fill="#b9c4d3">Identity, product, location</text>
+<text x="362" y="321" font-size="17" fill="#b9c4d3">Sound policy and exclusions</text>
+<path d="M620 250 H644" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="652" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="672" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">03</text>
+<text x="672" y="214" font-size="23" font-weight="700" fill="#f5f2eb">Generate</text>
+<text x="672" y="257" font-size="17" fill="#b9c4d3">Upload and bind references</text>
+<text x="672" y="289" font-size="17" fill="#b9c4d3">Set aspect ratio and duration</text>
+<text x="672" y="321" font-size="17" fill="#b9c4d3">Autonomous shots and pacing</text>
+<path d="M930 250 H954" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="962" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="982" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">04</text>
+<text x="982" y="214" font-size="23" font-weight="700" fill="#f5f2eb">Post &amp; review</text>
+<text x="982" y="257" font-size="17" fill="#b9c4d3">Check story and continuity</text>
+<text x="982" y="289" font-size="17" fill="#b9c4d3">Add exact text and music</text>
+<text x="982" y="321" font-size="17" fill="#b9c4d3">Revise specific problems</text>
+<path d="M40 396 H1240" stroke="#354354"/>
+<text x="40" y="432" font-size="18" font-weight="700" fill="#c9aa76">Your creative constraints</text>
+<text x="40" y="460" font-size="18" fill="#d8dfe8">Story · Dialogue · Performance · Product · Ending · Sound</text>
+<text x="40" y="506" font-size="18" font-weight="700" fill="#c9aa76">Seedance chooses</text>
+<text x="40" y="534" font-size="18" fill="#d8dfe8">Shot count · Framing · Camera language · Transitions · Pacing</text>
+<text x="40" y="569" font-size="14" fill="#8998ab">Workflow illustration, not a software interface. Fixed storyboards require an explicit request.</text></g></svg>

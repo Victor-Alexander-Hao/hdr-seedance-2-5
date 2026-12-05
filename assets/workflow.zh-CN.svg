@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="590" viewBox="0 0 1280 590" role="img" aria-labelledby="title desc">
+<title id="title">从创意到可生成的叙事提示词</title><desc id="desc">故事约束先明确 · 影像表达留出空间</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#8e9bab"/></marker></defs>
+<rect width="1280" height="590" rx="20" fill="#101722"/>
+<g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif">
+<text x="40" y="59" fill="#f5f2eb" font-size="32" font-weight="700">从创意到可生成的叙事提示词</text>
+<text x="40" y="97" fill="#aab6c6" font-size="18">故事约束先明确 · 影像表达留出空间</text>
+<rect x="32" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="52" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">01</text>
+<text x="52" y="214" font-size="23" font-weight="700" fill="#f5f2eb">创意与参考</text>
+<text x="52" y="257" font-size="17" fill="#b9c4d3">人物、目标与情境</text>
+<text x="52" y="289" font-size="17" fill="#b9c4d3">必须保留的对白和动作</text>
+<text x="52" y="321" font-size="17" fill="#b9c4d3">参考图与可见结尾</text>
+<path d="M310 250 H334" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="342" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#c9aa76" stroke-width="1.5"/>
+<text x="362" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">02</text>
+<text x="362" y="214" font-size="23" font-weight="700" fill="#f5f2eb">提示词整理</text>
+<text x="362" y="257" font-size="17" fill="#b9c4d3">因果链与表演基调</text>
+<text x="362" y="289" font-size="17" fill="#b9c4d3">人物、产品与场景连续性</text>
+<text x="362" y="321" font-size="17" fill="#b9c4d3">声音要求和避免项</text>
+<path d="M620 250 H644" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="652" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="672" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">03</text>
+<text x="672" y="214" font-size="23" font-weight="700" fill="#f5f2eb">平台生成</text>
+<text x="672" y="257" font-size="17" fill="#b9c4d3">上传并绑定实际素材</text>
+<text x="672" y="289" font-size="17" fill="#b9c4d3">设置画幅与总时长</text>
+<text x="672" y="321" font-size="17" fill="#b9c4d3">自主选择镜头和节奏</text>
+<path d="M930 250 H954" fill="none" stroke="#8e9bab" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="962" y="139" width="270" height="222" rx="14" fill="#1a2533" stroke="#354354" stroke-width="1.5"/>
+<text x="982" y="173" font-size="13" fill="#c9aa76" letter-spacing="2">04</text>
+<text x="982" y="214" font-size="23" font-weight="700" fill="#f5f2eb">后期与检查</text>
+<text x="982" y="257" font-size="17" fill="#b9c4d3">核对剧情、身份和产品</text>
+<text x="982" y="289" font-size="17" fill="#b9c4d3">添加准确文字与配乐</text>
+<text x="982" y="321" font-size="17" fill="#b9c4d3">针对具体问题再迭代</text>
+<path d="M40 396 H1240" stroke="#354354"/>
+<text x="40" y="432" font-size="18" font-weight="700" fill="#c9aa76">你保留的控制</text>
+<text x="40" y="460" font-size="18" fill="#d8dfe8">剧情 · 对白 · 表演 · 产品外观 · 结尾状态 · 声音</text>
+<text x="40" y="506" font-size="18" font-weight="700" fill="#c9aa76">模型的自主权</text>
+<text x="40" y="534" font-size="18" fill="#d8dfe8">镜头数量 · 构图与景别 · 运镜 · 转场 · 节奏</text>
+<text x="40" y="569" font-size="14" fill="#8998ab">流程示意，不是软件界面；只有明确要求时才切换到固定分镜。</text></g></svg>
