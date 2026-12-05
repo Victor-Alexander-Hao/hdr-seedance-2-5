@@ -52,7 +52,9 @@ The skill helps articulate constraints. It cannot guarantee verbatim dialogue, e
 
 After their spacecraft makes an emergency landing, two aliens meet a local man in a field. Their need to restore power brings the charging unit into the action and sets up the return to flight. Watch for when the product appears, how the characters use it, and how their everyday reactions play against the sci-fi premise.
 
-<!-- alien-recharge-player -->
+https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742
+
+[Open the demo video](https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742)
 
 ## Installation and invocation
 

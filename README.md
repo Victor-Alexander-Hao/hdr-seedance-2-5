@@ -52,7 +52,9 @@ Skill 能帮助明确约束，但不能保证生成平台逐字保留对白、�
 
 飞船迫降后，两位外星人在田间遇到一位当地人。给飞船恢复供电的难题带出充电设备的实际使用，也推动故事回到起飞。可以留意产品何时登场、人物如何与它互动，以及科幻情境和日常反应之间的反差。
 
-<!-- alien-recharge-player -->
+https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742
+
+[打开样片视频](https://github.com/user-attachments/assets/adb56476-2815-4516-91fb-3d44622f6742)
 
 ## 安装与调用
 
