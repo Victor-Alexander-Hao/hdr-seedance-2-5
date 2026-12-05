@@ -1,0 +1,6 @@
+interface:
+  display_name: "HDR-seedance-2-5"
+  short_description: "生成保留剧情控制权的 Seedance 2.5 自主分镜提示词"
+  default_prompt: "Use $hdr-seedance-2-5 to turn my idea into a Seedance 2.5 prompt."
+policy:
+  allow_implicit_invocation: true
